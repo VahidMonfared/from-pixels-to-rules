@@ -1,0 +1,6 @@
+Channels zeroed,Top-probe channels acc.,Random channels acc. (mean ± SD),recall_glioma,recall_meningioma,recall_no_tumor,recall_pituitary
+16,99.3,99.3 ± 0.0,0.984,0.993,1.000,0.997
+64,99.3,99.3 ± 0.0,0.984,0.993,1.000,0.997
+256,99.3,99.3 ± 0.0,0.984,0.993,1.000,0.997
+512,99.3,99.3 ± 0.0,0.984,0.993,1.000,0.997
+1024,99.1,99.2 ± 0.1,0.984,0.987,1.000,0.997

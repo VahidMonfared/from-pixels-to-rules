@@ -1,0 +1,2 @@
+run,arch,seed,val_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_f1,val_mcc,val_auc_ovr_macro,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,test_mcc,test_auc_ovr_macro
+efficientnet_b0_C1_seed0,efficientnet_b0,0,0.994,0.9942314672904735,0.9940666884602811,0.9941426559564572,0.9939920922145663,0.9919633311236878,0.9995145188086381,0.993,0.9940961012488854,0.9935956718645463,0.993833835599465,0.9929974163420884,0.9904479315738757,0.9990752645629732

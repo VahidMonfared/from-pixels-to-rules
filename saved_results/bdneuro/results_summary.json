@@ -1,0 +1,439 @@
+{
+ "teacher": {
+  "run": "efficientnet_b0_C1_seed0",
+  "arch": "efficientnet_b0",
+  "test": {
+   "accuracy": 0.993,
+   "macro_precision": 0.9940961012488854,
+   "macro_recall": 0.9935956718645463,
+   "macro_f1": 0.993833835599465,
+   "weighted_f1": 0.9929974163420884,
+   "mcc": 0.9904479315738757,
+   "auc_ovr_macro": 0.9990752645629732
+  },
+  "ci95": {
+   "accuracy": [
+    0.987,
+    0.998
+   ],
+   "macro_f1": [
+    0.9889096354961447,
+    0.9981820732564575
+   ],
+   "auc_ovr_macro": [
+    0.9978903698480579,
+    0.9998944102995668
+   ],
+   "mcc": [
+    0.9824429627764604,
+    0.9972643098298238
+   ]
+  }
+ },
+ "per_architecture": {
+  "EfficientNet-B0": {
+   "test_accuracy_mean": 0.993,
+   "test_accuracy_sd": null,
+   "test_macro_f1_mean": 0.993833835599465
+  }
+ },
+ "mcnemar_arch": null,
+ "H1": {
+  "teacher_acc": 0.993,
+  "published_min": 0.9442,
+  "published_best": 0.992,
+  "within_published_range": true,
+  "best_baseline_inside_teacher_CI": true,
+  "teacher_mean_exceeds_best": true
+ },
+ "teacher_flip_tta": {
+  "accuracy": 0.992,
+  "macro_precision": 0.993293562988528,
+  "macro_recall": 0.9926114198960424,
+  "macro_f1": 0.9929303609354135,
+  "weighted_f1": 0.9919957594871884,
+  "mcc": 0.9890893323505198,
+  "auc_ovr_macro": 0.9994283015991743
+ },
+ "ensemble": {
+  "accuracy": 0.993,
+  "macro_precision": 0.9940961012488854,
+  "macro_recall": 0.9935956718645463,
+  "macro_f1": 0.993833835599465,
+  "weighted_f1": 0.9929974163420884,
+  "mcc": 0.9904479315738757,
+  "auc_ovr_macro": 0.9990752645629732
+ },
+ "ensemble_tta": {
+  "accuracy": 0.992,
+  "macro_precision": 0.993293562988528,
+  "macro_recall": 0.9926114198960424,
+  "macro_f1": 0.9929303609354135,
+  "weighted_f1": 0.9919957594871884,
+  "mcc": 0.9890893323505198,
+  "auc_ovr_macro": 0.9994283015991743
+ },
+ "teacher_without_duplicates": {
+  "accuracy": 0.9929506545820745,
+  "macro_precision": 0.9940468210183466,
+  "macro_recall": 0.9935707976567603,
+  "macro_f1": 0.99379670054881,
+  "weighted_f1": 0.9929481597698804,
+  "mcc": 0.9903868724818085,
+  "auc_ovr_macro": 0.9990712145366515
+ },
+ "tumor_detection": {
+  "sensitivity": 0.9965116279069768,
+  "specificity": 1.0
+ },
+ "student_feature_set": "B",
+ "unet": {
+  "impl": "smp",
+  "weighted_tumor_iou": 0.7752680731700338,
+  "weighted_dice": 0.8485881253746708,
+  "weighted_miou_fg_bg": 0.8853565424516646,
+  "no_tumor_false_positive_rate": 0.0
+ },
+ "student": {
+  "depth": 4,
+  "min_samples_leaf": 1,
+  "test": {
+   "fidelity_r2": 0.7041302366855566,
+   "agreement": 0.842,
+   "accuracy": 0.842,
+   "macro_precision": 0.8617607088719903,
+   "macro_recall": 0.862678065977047,
+   "macro_f1": 0.8589466651181483,
+   "weighted_f1": 0.839941834687206,
+   "mcc": 0.7875095108102113,
+   "auc_ovr_macro": 0.9481550813856566
+  },
+  "agreement_ci95": [
+   0.818,
+   0.864
+  ]
+ },
+ "H2": {
+  "agreement": 0.842,
+  "r2": 0.7041302366855566,
+  "agreement_ge_0_90": false,
+  "r2_ge_0_70": true,
+  "supported": false
+ },
+ "formula": {
+  "nonzero_terms": 22,
+  "test_agreement": 0.886,
+  "test_accuracy": 0.887
+ },
+ "H3": {
+  "median_energy_in_mask_gradcam": 0.05607091262936592,
+  "mean_energy_in_mask_gradcam": 0.11057399185089227,
+  "median_enrichment_over_chance": 4.376505374285131,
+  "pointing_strict": 0.3798358733880422,
+  "most_energy_inside": false,
+  "tumor_drop_mean": 0.1486484706401825,
+  "random_drop_mean": 0.0002749842533376068,
+  "deletion_beats_random": true,
+  "supported": false
+ },
+ "external": {
+  "dataset": "BDNeuro-MRI v7 (DOI 10.17632/zwr4ntf94j.7)",
+  "leakage": {
+   "exact": 2813,
+   "near": 3701,
+   "total": 5941,
+   "threshold_bits": 6
+  },
+  "n_clean": 2240,
+  "plane_classifier_acc_brisc": 0.983,
+  "student_brisc_test_with_predicted_plane": {
+   "fidelity_r2": 0.7041302366855566,
+   "agreement": 0.842,
+   "accuracy": 0.842,
+   "macro_precision": 0.8617607088719903,
+   "macro_recall": 0.862678065977047,
+   "macro_f1": 0.8589466651181483,
+   "weighted_f1": 0.839941834687206,
+   "mcc": 0.7875095108102113,
+   "auc_ovr_macro": 0.9481550813856566
+  },
+  "brisc": {
+   "teacher": {
+    "accuracy": 0.993,
+    "macro_precision": 0.9940961012488854,
+    "macro_recall": 0.9935956718645463,
+    "macro_f1": 0.993833835599465,
+    "weighted_f1": 0.9929974163420884,
+    "mcc": 0.9904479315738757,
+    "auc_ovr_macro": 0.9990752645629732
+   },
+   "teacher_ci": {
+    "accuracy": [
+     0.987,
+     0.998
+    ],
+    "macro_f1": [
+     0.9889096354961447,
+     0.9981820732564575
+    ],
+    "auc_ovr_macro": [
+     0.9978903698480579,
+     0.9998944102995668
+    ],
+    "mcc": [
+     0.9824429627764604,
+     0.9972643098298238
+    ]
+   },
+   "student": {
+    "accuracy": 0.842,
+    "macro_precision": 0.8617607088719903,
+    "macro_recall": 0.862678065977047,
+    "macro_f1": 0.8589466651181483,
+    "weighted_f1": 0.839941834687206,
+    "mcc": 0.7875095108102113,
+    "auc_ovr_macro": 0.9481550813856566
+   },
+   "formula": {
+    "accuracy": 0.887,
+    "macro_precision": 0.9001600813318956,
+    "macro_recall": 0.8989900159538882,
+    "macro_f1": 0.8985380035174363,
+    "weighted_f1": 0.8861862239688811,
+    "mcc": 0.8463274440961156,
+    "auc_ovr_macro": 0.9749602449887336
+   },
+   "agreement": 0.842,
+   "formula_agreement": 0.886,
+   "r2": 0.7041302366855566
+  },
+  "bdneuro_clean": {
+   "teacher": {
+    "accuracy": 0.85,
+    "macro_precision": 0.8193466742019763,
+    "macro_recall": 0.8669579453792762,
+    "macro_f1": 0.8260083322142977,
+    "weighted_f1": 0.8572856865251192,
+    "mcc": 0.7914911602462051,
+    "auc_ovr_macro": 0.9651990635144313
+   },
+   "teacher_ci": {
+    "accuracy": [
+     0.8357142857142857,
+     0.864296875
+    ],
+    "macro_f1": [
+     0.8085447772701266,
+     0.8433172569150953
+    ],
+    "auc_ovr_macro": [
+     0.9594538515379433,
+     0.9707601796480166
+    ],
+    "mcc": [
+     0.7724597544307314,
+     0.8104506605018053
+    ]
+   },
+   "student": {
+    "accuracy": 0.7790178571428571,
+    "macro_precision": 0.7195778256313731,
+    "macro_recall": 0.7652962802755363,
+    "macro_f1": 0.7324561238133755,
+    "weighted_f1": 0.785992014649631,
+    "mcc": 0.6908769090577606,
+    "auc_ovr_macro": 0.8957136469358828
+   },
+   "formula": {
+    "accuracy": 0.7660714285714286,
+    "macro_precision": 0.7084270843361107,
+    "macro_recall": 0.7714646337051103,
+    "macro_f1": 0.7219535733119276,
+    "weighted_f1": 0.7768728978734071,
+    "mcc": 0.6836485041216176,
+    "auc_ovr_macro": 0.9127469266388943
+   },
+   "agreement": 0.7196428571428571,
+   "formula_agreement": 0.71875,
+   "r2": 0.17788161534625824
+  },
+  "bdneuro_official_test_clean": {
+   "teacher": {
+    "accuracy": 0.8371428571428572,
+    "macro_precision": 0.7960006524915247,
+    "macro_recall": 0.8503957936236417,
+    "macro_f1": 0.8063773294622696,
+    "weighted_f1": 0.8453573821399326,
+    "mcc": 0.7731769692351699,
+    "auc_ovr_macro": 0.9640791049406692
+   },
+   "teacher_ci": {
+    "accuracy": [
+     0.7971428571428572,
+     0.8742857142857143
+    ],
+    "macro_f1": [
+     0.7575711517608513,
+     0.8501115642056546
+    ],
+    "auc_ovr_macro": [
+     0.9488378667026022,
+     0.9779189584802049
+    ],
+    "mcc": [
+     0.7228361084000166,
+     0.82426866829495
+    ]
+   },
+   "student": {
+    "accuracy": 0.7914285714285715,
+    "macro_precision": 0.7288731373390791,
+    "macro_recall": 0.7627963768470097,
+    "macro_f1": 0.7365788020771381,
+    "weighted_f1": 0.7963326658563931,
+    "mcc": 0.7069891616518015,
+    "auc_ovr_macro": 0.9043056015529158
+   },
+   "formula": {
+    "accuracy": 0.7742857142857142,
+    "macro_precision": 0.7134051079506694,
+    "macro_recall": 0.7655042112637049,
+    "macro_f1": 0.7242647606103798,
+    "weighted_f1": 0.78710585558016,
+    "mcc": 0.6928732845728282,
+    "auc_ovr_macro": 0.9155112889438576
+   },
+   "agreement": 0.7057142857142857,
+   "formula_agreement": 0.7228571428571429,
+   "r2": 0.11348294963975147
+  },
+  "teacher_tta_clean": {
+   "accuracy": 0.8504464285714286,
+   "macro_precision": 0.8214802600024982,
+   "macro_recall": 0.8675467187031616,
+   "macro_f1": 0.8266139771120942,
+   "weighted_f1": 0.8578332891190276,
+   "mcc": 0.7924343689888566,
+   "auc_ovr_macro": 0.967493271882346
+  },
+  "teacher_including_duplicates": {
+   "accuracy": 0.9367109914155866,
+   "macro_precision": 0.9367889982079788,
+   "macro_recall": 0.919601701528223,
+   "macro_f1": 0.9254059341370648,
+   "weighted_f1": 0.9361590794625282,
+   "mcc": 0.9133576490005525,
+   "auc_ovr_macro": 0.983320656262969
+  }
+ },
+ "stage_times_min": {
+  "flowchart": 0.34,
+  "download": 2.68,
+  "index": 3.34,
+  "teachers trained": 3.52,
+  "teachers evaluated": 4.0,
+  "RQ1 done": 4.68,
+  "U-Net done": 5.2,
+  "features done": 16.24,
+  "RQ2 done": 53.96,
+  "RQ3 done": 56.65,
+  "RQ4 done": 58.06,
+  "external data loaded": 58.46,
+  "plane classifier": 59.02,
+  "external evaluated": 66.93,
+  "external saliency and rules": 67.49
+ },
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scikit-image": "0.25.2",
+  "matplotlib": "3.10.0",
+  "segmentation_models_pytorch": "0.6.0",
+  "gpu": "Tesla T4"
+ },
+ "config": {
+  "SEED": 42,
+  "SEEDS": [
+   0
+  ],
+  "IMG_SIZE": 256,
+  "VAL_FRAC": 0.1,
+  "BATCH": 48,
+  "ARCHS": [
+   "efficientnet_b0"
+  ],
+  "CANDIDATES": [
+   {
+    "name": "C1",
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "label_smoothing": 0.1,
+    "epochs": 25
+   },
+   {
+    "name": "C2",
+    "lr": 0.001,
+    "wd": 0.0001,
+    "label_smoothing": 0.1,
+    "epochs": 25
+   },
+   {
+    "name": "C3",
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "label_smoothing": 0.0,
+    "epochs": 40
+   }
+  ],
+  "TARGET_VAL_ACC": 0.992,
+  "UNET_ENCODER": "resnet34",
+  "UNET_EPOCHS": 40,
+  "UNET_LR": 0.0003,
+  "UNET_BATCH": 16,
+  "MIN_TUMOR_PIXELS": 10,
+  "MIN_TUMOR_GRID": [
+   10,
+   30,
+   60,
+   120,
+   250,
+   500
+  ],
+  "K_AUG": 4,
+  "STUDENT_DEPTH": 4,
+  "DEPTH_SWEEP": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "MIN_LEAF_GRID": [
+   1,
+   5,
+   20,
+   50
+  ],
+  "DELETION_STEPS": 21,
+  "RANDOM_REGION_TRIES": 100,
+  "POINTING_TOL_PX": 15,
+  "ABLATION_K": [
+   16,
+   64,
+   256,
+   512,
+   1024
+  ],
+  "ABLATION_RANDOM_REPEATS": 10,
+  "N_JOBS": 8,
+  "N_BOOT": 2000,
+  "USE_DRIVE": false,
+  "INCLUDE_WEIGHTS": false
+ }
+}

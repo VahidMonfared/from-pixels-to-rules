@@ -1,0 +1,5 @@
+Class,n,Tumor IoU (ours),Dice (ours),mean IoU tumor+background (ours),U-Net mIoU (BRISC [1]),SaberNet mIoU (BRISC [1])
+Glioma,254,63.6,72.9,81.3,69.7,74.0
+Meningioma,306,88.0,93.0,93.8,77.1,82.4
+Pituitary,300,78.7,86.7,89.2,79.3,84.3
+Weighted (by n),860,77.5,84.9,88.5,75.7,80.6

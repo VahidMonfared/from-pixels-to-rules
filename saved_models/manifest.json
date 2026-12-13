@@ -1,0 +1,43 @@
+{
+ "teacher_tag": "efficientnet_b0_C1_seed0",
+ "feature_set": "B",
+ "feats": [
+  "area_pct",
+  "dist_midline",
+  "dist_center",
+  "vert_pos",
+  "edge_dist",
+  "eccentricity",
+  "solidity",
+  "rel_intensity",
+  "rim_contrast",
+  "heterogeneity",
+  "plane_axial",
+  "plane_coronal"
+ ],
+ "features_all": [
+  "area_pct",
+  "dist_midline",
+  "dist_center",
+  "vert_pos",
+  "edge_dist",
+  "eccentricity",
+  "solidity",
+  "rel_intensity",
+  "rim_contrast",
+  "homogeneity",
+  "heterogeneity",
+  "plane_axial",
+  "plane_coronal",
+  "plane_sagittal"
+ ],
+ "classes": [
+  "glioma",
+  "meningioma",
+  "no_tumor",
+  "pituitary"
+ ],
+ "image_size": 256,
+ "saved": "2026-11-24 03:23",
+ "note": "predicted masks: np.unpackbits(x, axis=-1)[..., :image_size].astype(bool)"
+}

@@ -1,0 +1,5 @@
+arch,config,lr,label_smoothing,epochs,val_accuracy,val_macro_f1,selected
+EfficientNet-B0,C1,0.0003,0.1,25,0.9940,0.9941,True
+ResNet-50,C1,0.0003,0.1,25,0.9900,0.9905,False
+ResNet-50,C2,0.001,0.1,25,0.9880,0.9886,False
+ResNet-50,C3,0.0003,0.0,40,0.9920,0.9921,True

@@ -1,0 +1,73 @@
+network,stage,target,test_r2
+trained teacher,stage0,area_pct,0.2830411701056338
+trained teacher,stage0,dist_midline,0.36008583303051733
+trained teacher,stage0,vert_pos,0.19942787468681045
+trained teacher,stage0,rim_contrast,0.17910504161233887
+trained teacher,stage1,area_pct,0.266297998162483
+trained teacher,stage1,dist_midline,0.2650712489227801
+trained teacher,stage1,vert_pos,0.1525467666652559
+trained teacher,stage1,rim_contrast,0.15404711634569168
+trained teacher,stage2,area_pct,0.30471517935975856
+trained teacher,stage2,dist_midline,0.32655839936874753
+trained teacher,stage2,vert_pos,0.28060368812744585
+trained teacher,stage2,rim_contrast,0.2132879262012718
+trained teacher,stage3,area_pct,0.34070695572825993
+trained teacher,stage3,dist_midline,0.34271584403799793
+trained teacher,stage3,vert_pos,0.34248732337257093
+trained teacher,stage3,rim_contrast,0.26910712698734507
+trained teacher,stage4,area_pct,0.441532947385621
+trained teacher,stage4,dist_midline,0.44359461049829674
+trained teacher,stage4,vert_pos,0.49651597660730007
+trained teacher,stage4,rim_contrast,0.33490183355705305
+trained teacher,stage5,area_pct,0.5178162084404891
+trained teacher,stage5,dist_midline,0.4617148770306625
+trained teacher,stage5,vert_pos,0.6522455211070042
+trained teacher,stage5,rim_contrast,0.42788266459347857
+trained teacher,stage6,area_pct,0.583808989253207
+trained teacher,stage6,dist_midline,0.6327687486822118
+trained teacher,stage6,vert_pos,0.7839049140855994
+trained teacher,stage6,rim_contrast,0.5678677719807632
+trained teacher,stage7,area_pct,0.6396467410203527
+trained teacher,stage7,dist_midline,0.6520720702253633
+trained teacher,stage7,vert_pos,0.8199280754859104
+trained teacher,stage7,rim_contrast,0.5625456791394926
+trained teacher,stage8,area_pct,0.7044203615715354
+trained teacher,stage8,dist_midline,0.696368862575718
+trained teacher,stage8,vert_pos,0.8670091110248271
+trained teacher,stage8,rim_contrast,0.6051343182876611
+random network (control),stage0,area_pct,0.2705530682101943
+random network (control),stage0,dist_midline,0.18575141891162383
+random network (control),stage0,vert_pos,0.1191202259730677
+random network (control),stage0,rim_contrast,0.0560893354120916
+random network (control),stage1,area_pct,0.2826361008927579
+random network (control),stage1,dist_midline,0.2545306455705608
+random network (control),stage1,vert_pos,0.16866194849466232
+random network (control),stage1,rim_contrast,0.1281847249183522
+random network (control),stage2,area_pct,0.28106471598961313
+random network (control),stage2,dist_midline,0.26020785119339584
+random network (control),stage2,vert_pos,0.16371299773452574
+random network (control),stage2,rim_contrast,0.12673651806475583
+random network (control),stage3,area_pct,0.286222177422806
+random network (control),stage3,dist_midline,0.2641222437286309
+random network (control),stage3,vert_pos,0.08895145432748397
+random network (control),stage3,rim_contrast,0.14344857181297266
+random network (control),stage4,area_pct,0.3040931248651897
+random network (control),stage4,dist_midline,0.31261941672387283
+random network (control),stage4,vert_pos,0.2486167459728822
+random network (control),stage4,rim_contrast,0.14415373017081157
+random network (control),stage5,area_pct,-0.0067077672202819905
+random network (control),stage5,dist_midline,-2.0067832808168262e-05
+random network (control),stage5,vert_pos,-0.00020375665779615026
+random network (control),stage5,rim_contrast,-0.004754456169376642
+random network (control),stage6,area_pct,-0.0067077672202819905
+random network (control),stage6,dist_midline,-2.0067832808168262e-05
+random network (control),stage6,vert_pos,-0.00020375665779615026
+random network (control),stage6,rim_contrast,-0.004754456169376642
+random network (control),stage7,area_pct,-0.0067077672202819905
+random network (control),stage7,dist_midline,-2.0067832808168262e-05
+random network (control),stage7,vert_pos,-0.00020375665779615026
+random network (control),stage7,rim_contrast,-0.004754456169376642
+random network (control),stage8,area_pct,-0.0067077672202819905
+random network (control),stage8,dist_midline,-2.0067832808168262e-05
+random network (control),stage8,vert_pos,-0.00020375665779615026
+random network (control),stage8,rim_contrast,-0.004754456169376642

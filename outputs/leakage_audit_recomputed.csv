@@ -1,0 +1,12 @@
+,BDNeuro-MRI v7,PMRAM v1
+images,5941,1410
+pHash distance 0,3237,528
+duplicates (≤ 6 bits),3701,609
+share,62.3%,43.2%
+Glioma,55%,51%
+Meningioma,83%,9%
+No tumor,10%,6%
+Pituitary,81%,100%
+teacher acc: duplicates only,0.989,0.998
+teacher acc: all images (naive),0.937,0.932
+teacher acc: duplicates removed,0.850,0.881

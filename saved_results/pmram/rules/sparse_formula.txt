@@ -1,0 +1,9 @@
+Sparse linear surrogate (C=0.01, 22 non-zero terms; terms with |standardised weight| < 0.005 not printed)
+Predicted class = the class with the largest score
+
+score_glioma = +1.18 -6.66·rim_contrast +1.69·rel_intensity +4.03·heterogeneity -1.41·vert_pos +0.643·dist_midline +0.425·edge_dist
+score_meningioma = -0.271 -15.5·heterogeneity +4.38·dist_center +0.262·area_pct +1.05·rel_intensity +0.984·rim_contrast
+score_no_tumor = +5.92 -6.75·solidity -2·rel_intensity
+score_pituitary = +1.88 -7.12·dist_midline -5.4·dist_center -0.327·area_pct +4.31·vert_pos -0.726·rel_intensity +0.825·solidity -0.599·plane_coronal +0.441·eccentricity +0.959·heterogeneity
+
+Test agreement with teacher: 88.6%  |  test accuracy vs. truth: 88.7%

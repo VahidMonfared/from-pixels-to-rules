@@ -1,0 +1,9 @@
+image,truth,teacher,teacher p,tree,formula,path through the tree
+brisc2025_test_00001_gl_ax_t1.jpg,Glioma,Glioma,0.921,Glioma,Glioma,edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast ≤ 0.296 AND rel_intensity ≤ 1.09
+brisc2025_test_00002_gl_ax_t1.jpg,Glioma,Glioma,0.934,Glioma,Glioma,edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast ≤ 0.296 AND rel_intensity ≤ 1.09
+brisc2025_test_00255_me_ax_t1.jpg,Meningioma,Meningioma,0.847,Glioma,Glioma,edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast > 0.296 AND heterogeneity > 0.204
+brisc2025_test_00256_me_ax_t1.jpg,Meningioma,Meningioma,0.798,Meningioma,Meningioma,edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast > 0.296 AND heterogeneity ≤ 0.204
+brisc2025_test_00561_no_ax_t1.jpg,No tumor,No tumor,0.939,No tumor,No tumor,edge_dist ≤ 0.00391 AND plane_coronal ≤ 0.5 AND plane_axial > 0.5
+brisc2025_test_00562_no_ax_t1.jpg,No tumor,No tumor,0.858,No tumor,No tumor,edge_dist ≤ 0.00391 AND plane_coronal ≤ 0.5 AND plane_axial > 0.5
+brisc2025_test_00701_pi_ax_t1.jpg,Pituitary,Pituitary,0.911,Pituitary,Pituitary,edge_dist > 0.00391 AND dist_center ≤ 0.205 AND rim_contrast > 0.269 AND dist_midline ≤ 0.059
+brisc2025_test_00702_pi_ax_t1.jpg,Pituitary,Pituitary,0.895,Pituitary,Pituitary,edge_dist > 0.00391 AND dist_center ≤ 0.205 AND rim_contrast > 0.269 AND dist_midline ≤ 0.059

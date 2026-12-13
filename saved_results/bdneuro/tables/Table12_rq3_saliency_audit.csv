@@ -1,0 +1,5 @@
+Method,n,Energy in mask,Chance (mask area),Enrichment ×,Pointing game,Pointing ±15px,Deletion AUC ↓,Energy outside brain
+Grad-CAM,853,"0.111 [0.102, 0.119]",0.019,4.4 (median),"0.380 [0.348, 0.413]",0.573,"0.476 [0.465, 0.487]",0.157
+Grad-CAM++,853,"0.134 [0.124, 0.145]",0.019,5.8 (median),"0.382 [0.349, 0.416]",0.573,"0.484 [0.473, 0.494]",0.094
+Random smooth map (control),853,—,—,—,—,—,"0.685 [0.676, 0.694]",—
+"Grad-CAM, stride-16 layer (sensitivity)",853,"0.026 [0.024, 0.029]",0.019,1.0 (median),"0.080 [0.062, 0.097]",0.132,—,0.418

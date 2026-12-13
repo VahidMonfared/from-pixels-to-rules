@@ -1,0 +1,9 @@
+feature_set,min_samples_leaf,val_agreement,val_r2,selected
+A,1,0.8300,0.6743,False
+A,5,0.8300,0.6743,False
+A,20,0.8300,0.6743,False
+A,50,0.8300,0.6743,False
+B,1,0.8360,0.6951,True
+B,5,0.8360,0.6951,False
+B,20,0.8360,0.6951,False
+B,50,0.8360,0.6951,False

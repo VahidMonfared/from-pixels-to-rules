@@ -1,0 +1,14 @@
+Data,n,Model,Accuracy,Macro F1,AUC,MCC,ECE,Agreement w/ teacher,Fidelity R²
+BRISC official test (in-domain),1000,Teacher EfficientNet-B0,"0.9930 [0.987, 0.998]",0.9938,0.9991,0.9904,0.076,1.000,1.000
+BRISC official test (in-domain),1000,Student tree (depth 4),0.8420,0.8589,0.9482,0.7875,—,0.842,0.704
+BRISC official test (in-domain),1000,Sparse formula,0.8870,0.8985,0.9750,0.8463,—,0.886,—
+"BDNeuro, all images, duplicates removed",2240,Teacher EfficientNet-B0,"0.8500 [0.836, 0.864]",0.8260,0.9652,0.7915,0.030,1.000,1.000
+"BDNeuro, all images, duplicates removed",2240,Student tree (depth 4),0.7790,0.7325,0.8957,0.6909,—,0.720,0.178
+"BDNeuro, all images, duplicates removed",2240,Sparse formula,0.7661,0.7220,0.9127,0.6836,—,0.719,—
+"BDNeuro official test split, duplicates removed",350,Teacher EfficientNet-B0,"0.8371 [0.797, 0.874]",0.8064,0.9641,0.7732,0.061,1.000,1.000
+"BDNeuro official test split, duplicates removed",350,Student tree (depth 4),0.7914,0.7366,0.9043,0.7070,—,0.706,0.113
+"BDNeuro official test split, duplicates removed",350,Sparse formula,0.7743,0.7243,0.9155,0.6929,—,0.723,—
+"BDNeuro, all images INCLUDING duplicates",5941,Teacher EfficientNet-B0,0.9367,0.9254,0.9833,0.9134,0.057,—,—
+"BDNeuro, all images, duplicates removed",2240,Teacher + flip TTA,0.8504,0.8266,0.9675,0.7924,0.032,—,—
+"BDNeuro official test split (trained ON BDNeuro, dataset page)",889,DenseNet121 fine-tuned (in-domain),0.9831,0.9831,not reported,not reported,—,—,—
+"BDNeuro official test split (trained ON BDNeuro, dataset page)",889,ResNet50 fine-tuned (in-domain),0.9708,0.9708,not reported,not reported,—,—,—

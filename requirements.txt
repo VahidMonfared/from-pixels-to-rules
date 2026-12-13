@@ -1,0 +1,10 @@
+# Results viewer (main notebook, Sections 1-6): CPU only
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pillow>=10.0
+scikit-learn==1.6.1      # needed to load saved_models/sklearn_models.joblib exactly
+joblib>=1.3
+scipy>=1.11
+ipython
+jupyter

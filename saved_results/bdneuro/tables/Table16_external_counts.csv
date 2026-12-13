@@ -1,0 +1,5 @@
+Class,train,val,test,Total,Total (dataset page)
+Glioma,1534,329,328,2191,2191
+Meningioma,1035,222,221,1478,1478
+No tumor,551,118,118,787,787
+Pituitary,1040,223,222,1485,1485

@@ -1,0 +1,8 @@
+file,true,predicted,confidence,plane
+/content/data/brisc2025/classification_task/test/glioma/brisc2025_test_00060_gl_ax_t1.jpg,glioma,pituitary,0.9,axial
+/content/data/brisc2025/classification_task/test/glioma/brisc2025_test_00151_gl_co_t1.jpg,glioma,meningioma,0.843,coronal
+/content/data/brisc2025/classification_task/test/glioma/brisc2025_test_00229_gl_sa_t1.jpg,glioma,meningioma,0.907,sagittal
+/content/data/brisc2025/classification_task/test/glioma/brisc2025_test_00234_gl_sa_t1.jpg,glioma,meningioma,0.8904,sagittal
+/content/data/brisc2025/classification_task/test/meningioma/brisc2025_test_00281_me_ax_t1.jpg,meningioma,glioma,0.8254,axial
+/content/data/brisc2025/classification_task/test/meningioma/brisc2025_test_00455_me_co_t1.jpg,meningioma,pituitary,0.9193,coronal
+/content/data/brisc2025/classification_task/test/pituitary/brisc2025_test_00826_pi_co_t1.jpg,pituitary,meningioma,0.9307,coronal

@@ -1,0 +1,12 @@
+,BRISC official test,"BDNeuro-MRI v7, duplicates removed","PMRAM v1, duplicates removed"
+n,1000,2240,801
+Teacher acc [95% CI],"0.993 [0.987, 0.998]","0.850 [0.836, 0.865]","0.881 [0.859, 0.904]"
+Teacher macro F1,0.994,0.826,0.905
+Teacher AUC,0.999,0.965,0.981
+Teacher MCC,0.99,0.791,0.827
+Teacher ECE,0.076,0.03,0.058
+Tree acc,0.842,0.779,0.783
+Tree agreement,0.842,0.72,0.722
+Tree fidelity R²,0.704,0.178,0.302
+Formula acc,0.887,0.766,0.853
+Formula agreement,0.886,0.719,0.789

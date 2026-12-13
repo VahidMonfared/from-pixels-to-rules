@@ -1,0 +1,9 @@
+-r requirements.txt
+# Optional image inference packages
+torch>=2.2
+torchvision>=0.17
+segmentation-models-pytorch==0.6.0
+scikit-image==0.25.2
+tqdm
+# Versions used in the logged Colab runs: Python 3.13.16, torch 2.14.1+cu130, torchvision 0.29.1,
+# numpy 2.4.6, pandas 2.2.3, scikit-learn 1.6.1, scikit-image 0.25.2, matplotlib 3.10.0, smp 0.6.0

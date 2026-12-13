@@ -1,0 +1,9 @@
+Student decision tree (depth 4, min_samples_leaf=1) distilled from EfficientNet-B0
+6 rules after merging leaves that predict the same class
+
+Rule  1: IF edge_dist ≤ 0.00391 THEN No tumor   [training rows 4840, test images 143, agreement with teacher 97.9%]
+Rule  2: IF edge_dist > 0.00391 AND dist_center ≤ 0.205 AND rim_contrast ≤ 0.269 THEN Glioma   [training rows 792, test images 40, agreement with teacher 77.5%]
+Rule  3: IF edge_dist > 0.00391 AND dist_center ≤ 0.205 AND rim_contrast > 0.269 THEN Pituitary   [training rows 7742, test images 349, agreement with teacher 79.4%]
+Rule  4: IF edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast ≤ 0.296 THEN Glioma   [training rows 3085, test images 138, agreement with teacher 94.9%]
+Rule  5: IF edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast > 0.296 AND heterogeneity ≤ 0.204 THEN Meningioma   [training rows 4489, test images 250, agreement with teacher 87.6%]
+Rule  6: IF edge_dist > 0.00391 AND dist_center > 0.205 AND rim_contrast > 0.296 AND heterogeneity > 0.204 THEN Glioma   [training rows 1552, test images 80, agreement with teacher 55.0%]
