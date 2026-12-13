@@ -120,11 +120,10 @@ from-pixels-to-rules/
 │   ├── 2_External_Validation_BDNeuro.ipynb            # overlap screening + zero-shot test (T4), outputs kept
 │   ├── 3_External_Validation_PMRAM.ipynb              # revised PMRAM pipeline for re-runs
 │   └── original_run/PMRAM_as_executed.ipynb           # original PMRAM run with outputs
-├── saved_models/      # tree, formula, plane classifier (.joblib) + per-image predictions (.npz)
+├── saved_models/      # teacher + U-Net weights (.pt), tree/formula (.joblib), per-image predictions (.npz)
 ├── saved_results/     # tables (CSV/Markdown), figures, rules and run logs per dataset
 ├── outputs/           # recomputed headline numbers and overlap audit
 ├── docs/figures/      # figures shown in this README
-└── weights/           # put the model weights here (see Releases)
 ```
 
 The `.npz` files hold, for every image: file name, label, teacher logits, student logits, formula probabilities, 14 concept features, predicted mask (bit-packed), predicted imaging plane, and the pHash distance to the nearest BRISC image.
@@ -136,14 +135,15 @@ The `.npz` files hold, for every image: file name, label, teacher logits, studen
 
 ## 💾 Model weights
 
-The trained teacher (`efficientnet_b0_C1_seed0.pt`, 16 MB) and U-Net (`unet_v2.pt`, 98 MB) are attached to **[Release v1.0](https://github.com/VahidMonfared/from-pixels-to-rules/releases/tag/v1.0)**:
+The trained models are included in [`saved_models/`](saved_models), with SHA-256 checksums in `SHA256SUMS.txt`:
 
-| File | Contents |
-|---|---|
-| `brisc_models_features_predictions.zip` | teacher + U-Net weights, fitted students, BRISC and BDNeuro-MRI per-image predictions |
-| `pmram_models_features_predictions.zip` | the same models with PMRAM per-image predictions |
+| File | Size | Contents |
+|---|---:|---|
+| `efficientnet_b0_C1_seed0.pt` | 16 MB | EfficientNet-B0 teacher (configuration C1, seed 0) |
+| `unet_v2.pt` | 98 MB | U-Net tumor segmenter (ResNet-34 encoder) |
+| `sklearn_models.joblib` | 68 KB | six-rule tree, sparse formula and imaging-plane classifier |
 
-Put `brisc_models_features_predictions.zip` in `weights/`; the notebooks find and extract it automatically.
+The entry-point notebook loads them from `saved_models/` directly. The pipeline notebooks were written to read a ZIP named `brisc_models_features_predictions.zip`; to re-run them from the saved models, zip the contents of `saved_models/` under that name.
 
 ---
 
@@ -180,7 +180,7 @@ In Google Colab, run this in the first cell, then open the notebook from `/conte
 
 **2. Re-run the full pipeline (GPU)**
 
-Open the notebooks in `notebooks/` in Colab with a GPU runtime and choose *Run all*. Install `requirements-demo.txt` for the image-level parts. The external-validation notebooks reuse the saved BRISC models from the Release.
+Open the notebooks in `notebooks/` in Colab with a GPU runtime and choose *Run all*. Install `requirements-demo.txt` for the image-level parts. The external-validation notebooks reuse the saved BRISC models (see Model weights).
 
 | Logged environment | |
 |---|---|
